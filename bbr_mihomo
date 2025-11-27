@@ -1,0 +1,4 @@
+payload:
+  - PROCESS-NAME,BattleBit.exe
+  - PROCESS-NAME,BattleBitEAC.exe
+  - PROCESS-NAME,EasyAntiCheat.exe
